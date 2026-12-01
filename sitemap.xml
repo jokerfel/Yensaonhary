@@ -31,6 +31,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://yensaonhary.netlify.app/blog/gia-yen-sao-2026.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -93,6 +99,36 @@
   <url>
     <loc>https://yensaonhary.netlify.app/blog/yen-tinh-che-lam-thu-cong.html</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/gia-vang-chung-khoan-30-11-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/cahn-dua-tam-ve-vang-afc.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/v-league-vong-9-2026-2027.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/mua-lu-mien-trung-thang-11-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/avengers-doomsday-trailer-cuoi.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
