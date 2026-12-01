@@ -132,4 +132,36 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+<!-- Chèn 5 entry này vào sitemap.xml NGAY TRƯỚC dòng </urlset> (sau entry avengers-doomsday-trailer-cuoi.html). Tổng thành 27 URL. -->
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/gia-vang-sjc-01-12-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/vn-index-01-12-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/chinh-sach-moi-01-12-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/thoi-tiet-01-12-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/mua-concert-thang-12-2026.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
