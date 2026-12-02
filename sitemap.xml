@@ -144,7 +144,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
 </urlset> (sau entry avengers-doomsday-trailer-cuoi.html). Tổng thành 27 URL. -->
   <url>
     <loc>https://yensaonhary.netlify.app/tin-hot/gia-vang-sjc-01-12-2026.html</loc>
@@ -263,6 +262,13 @@
 
   <url>
     <loc>https://yensaonhary.netlify.app/tin-hot/chay-nha-tphcm-duong-10a-02-12-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/tai-san-ma-hoa-15-dau-hieu-dang-ngo-02-12-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
