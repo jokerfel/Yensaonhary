@@ -132,19 +132,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-<!-- Chèn 5 entry này vào sitemap.xml NGAY TRƯỚC dòng   <url>
-    <loc>https://yensaonhary.netlify.app/tin-hot/thuong-tet-2027-binh-quan-8-91-trieu-cao-nhat-621-trieu.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://yensaonhary.netlify.app/tin-hot/khai-tu-8-nguoi-than-chiem-nha-77-ty-02-12-2026.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-</urlset> (sau entry avengers-doomsday-trailer-cuoi.html). Tổng thành 27 URL. -->
   <url>
     <loc>https://yensaonhary.netlify.app/tin-hot/gia-vang-sjc-01-12-2026.html</loc>
     <lastmod>2026-12-01</lastmod>
@@ -282,6 +269,20 @@
   </url>
 
   <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/phien-hop-chinh-phu-thang-11-tang-truong-2026-02-12-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/u17-mali-thang-dominica-4-1-02-12-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://yensaonhary.netlify.app/tin-hot/warren-buffett-qua-doi-o-tuoi-96-02-12-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -290,6 +291,27 @@
 
   <url>
     <loc>https://yensaonhary.netlify.app/tin-hot/tong-thong-belarus-tham-viet-nam-02-12-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/thuong-tet-2027-binh-quan-8-91-trieu-cao-nhat-621-trieu.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/khai-tu-8-nguoi-than-chiem-nha-77-ty-02-12-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://yensaonhary.netlify.app/tin-hot/nha-tho-le-giang-qua-doi-02-12-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
